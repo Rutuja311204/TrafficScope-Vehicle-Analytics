@@ -1,0 +1,1 @@
+Place your own authorized MP4 traffic recording here as traffic.mp4. Alternatively browse https://www.pexels.com/search/videos/traffic/ and download a clip permitted by its license (https://www.pexels.com/license/). Prefer fixed camera, vehicles crossing a horizontal line at 60% of frame height. No video is bundled or claimed tested.

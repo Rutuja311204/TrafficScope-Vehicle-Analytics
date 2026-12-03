@@ -1,0 +1,7 @@
+rtsp: yes
+rtspTransports: [tcp]
+paths:
+  traffic:
+    source: publisher
+  annotated:
+    source: publisher

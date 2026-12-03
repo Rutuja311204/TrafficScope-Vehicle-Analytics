@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
+psycopg[binary]==3.2.9
+ultralytics==8.3.120
+opencv-python==4.11.0.86
+numpy==1.26.4
+scipy==1.13.1
+lap==0.5.14
